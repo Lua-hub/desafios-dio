@@ -1,3 +1,4 @@
+//Calculando o vitorias e derrotas de um jogador
 let resultado = calcularNivel(75, 20);
 
 console.log(resultado);
